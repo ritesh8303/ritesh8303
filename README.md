@@ -1,7 +1,7 @@
 # Hi, I'm Ritesh Jadhav 👋  
 
 🚀 Aspiring Data Scientist | Generative AI & MLOps Enthusiast  
-🎓 BSc Data Science Graduate | Currently in Germany 🇩🇪  
+🎓 MSc Data Science Graduate ongoing | Currently in Germany 🇩🇪  
 
 I’m a hands-on data professional who believes in **learning by building real-world projects**, not just theory.  
 My focus is on **Data Science, Machine Learning, Generative AI, and MLOps**, with a strong interest in scalable, production-ready systems.
@@ -56,7 +56,7 @@ Each project is documented with:
 ---
 
 ## 📫 Connect With Me
-- 💼 LinkedIn: *Add your LinkedIn link here*
+- 💼 LinkedIn: linkedin.com/in/riteshjadhav8303
 - 📧 Email: riteshjadhav359@gmail.com
 
 ---
