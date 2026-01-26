@@ -56,7 +56,7 @@ Each project is documented with:
 ---
 
 ## 📫 Connect With Me
-- 💼 LinkedIn: linkedin.com/in/riteshjadhav8303
+- 💼 LinkedIn: 🔗 linkedin.com/in/riteshjadhav8303
 - 📧 Email: riteshjadhav359@gmail.com
 
 ---
