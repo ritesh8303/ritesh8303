@@ -1,4 +1,5 @@
 Hi, I'm Ritesh Jadhav 
+
 I am a Data Science professional passionate about building scalable, end-to-end cloud data engineering pipelines. My work focuses on infrastructure automation, serverless architectures, and optimizing data flow in production environments.
 
 Technical Expertise
