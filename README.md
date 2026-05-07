@@ -1,64 +1,34 @@
-# Hi, I'm Ritesh Jadhav 👋  
+Hi, I'm Ritesh Jadhav 
+I am a Data Science professional passionate about building scalable, end-to-end cloud data engineering pipelines. My work focuses on infrastructure automation, serverless architectures, and optimizing data flow in production environments.
 
-🚀 Aspiring Data Scientist | Generative AI & MLOps Enthusiast  
-🎓 MSc Data Science Graduate ongoing | Currently in Germany 🇩🇪  
+Technical Expertise
+Cloud & Infrastructure: AWS (Lambda, S3, SNS, Glue), Terraform (IaC)
 
-I’m a hands-on data professional who believes in **learning by building real-world projects**, not just theory.  
-My focus is on **Data Science, Machine Learning, Generative AI, and MLOps**, with a strong interest in scalable, production-ready systems.
+Data Engineering: Data Lakehouse Architecture, Medallion Architecture (Bronze/Silver/Gold)
 
----
+Languages: Python (Pydantic, Data Pipelines)
 
-## 🔍 What I’m Currently Working On
-- 📊 End-to-end **Data Science & Machine Learning projects**
-- 🤖 **Generative AI applications** (LLMs, RAG, prompt engineering)
-- ⚙️ **MLOps pipelines** (model training, deployment, monitoring)
-- ☁️ Cloud-based workflows using Docker & modern deployment tools
+Focus: Reproducibility, Version Control, and MLOps
 
----
+Featured Project: DataForge
+Currently, I am developing DataForge, a serverless Data Lakehouse built on AWS.
 
-## 🛠️ Tech Stack
-**Languages & Tools**
-- Python, SQL  
-- Pandas, NumPy, Scikit-learn  
-- Power BI, Tableau  
+Objective: To build a robust, modular data pipeline that supports high-volume data validation and automated alerts.
 
-**Machine Learning & AI**
-- Supervised & Unsupervised ML  
-- Model evaluation & feature engineering  
-- Generative AI, LLM fundamentals  
+Key Features:
 
-**MLOps & Deployment**
-- Streamlit, FastAPI  
-- Docker  
-- Git & GitHub  
-- CI/CD basics  
+Implements a Medallion Architecture to streamline data quality from raw to curated layers.
 
----
+Utilizes Terraform for Infrastructure as Code (IaC) to ensure environment reproducibility.
 
-## 📌 Projects
-You’ll find projects here that focus on:
-- Real-world datasets (finance, infrastructure, trade, weather, etc.)
-- Clean pipelines (data → model → deployment)
-- Business & decision-oriented problem solving
+Integrates Pydantic for rigorous data validation and AWS SNS for real-time monitoring and alerting.
 
-Each project is documented with:
-- Problem statement  
-- Approach & methodology  
-- Insights & results  
+Current Focus
+Expanding my expertise in Cloud Data Engineering and Production Pipeline Architecture.
 
----
+Actively exploring opportunities in the data and AI sectors, particularly roles involving complex cloud infrastructure.
 
-## 🎯 Career Goals
-- Become a **Data Scientist / MLOps Engineer**
-- Build impactful **AI-powered products**
-- Eventually start a **data & AI-focused company**
+I prioritize networking and building "vibe-coded" solutions that prioritize efficiency and code quality.
 
----
-
-## 📫 Connect With Me
-- 💼 LinkedIn: 🔗 linkedin.com/in/riteshjadhav8303
-- 📧 Email: riteshjadhav359@gmail.com
-
----
-
-⭐ If you like my work, feel free to **star** the repositories and follow my journey!
+📫 Get In Touch
+LinkedIn: https://www.linkedin.com/in/riteshjadhav8303
