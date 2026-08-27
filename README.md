@@ -1,35 +1,62 @@
-Hi, I'm Ritesh Jadhav 
+<div align="center">
 
-I am a Data Science professional passionate about building scalable, end-to-end cloud data engineering pipelines. My work focuses on infrastructure automation, serverless architectures, and optimizing data flow in production environments.
+# Ritesh Jadhav
 
-Technical Expertise
-Cloud & Infrastructure: AWS (Lambda, S3, SNS, Glue), Terraform (IaC)
+**Data Engineer** · M.Sc. Data Science · Berlin
 
-Data Engineering: Data Lakehouse Architecture, Medallion Architecture (Bronze/Silver/Gold)
+I ship live data systems — and the quality layer that keeps AI from hallucinating the warehouse.
 
-Languages: Python (Pydantic, Data Pipelines)
+[Portfolio](https://ritesh8303.github.io/portfolio/) · [DataForge](https://ritesh8303.github.io/dataforge/) · [LinkedIn](https://linkedin.com/in/riteshjadhav8303) · [Email](mailto:riteshjadhav359@gmail.com)
 
-Focus: Reproducibility, Version Control, and MLOps
+[![DataForge jobs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2F2aww80hwgj.execute-api.eu-central-1.amazonaws.com%2F&query=%24.total_jobs&label=DataForge%20jobs&color=2563eb)](https://ritesh8303.github.io/dataforge/)
+[![Open](https://img.shields.io/badge/open-thesis%20%2F%20Werkstudent%20%2F%20internship-22c55e)](mailto:riteshjadhav359@gmail.com)
 
-Featured Project: DataForge
-Currently, I am developing DataForge, a serverless Data Lakehouse built on AWS.
+</div>
 
-Objective: To build a robust, modular data pipeline that supports high-volume data validation and automated alerts.
+---
 
-Key Features:
+## What I actually run
 
-Implements a Medallion Architecture to streamline data quality from raw to curated layers.
+Not a notebook. A lakehouse that is on right now.
 
-Utilizes Terraform for Infrastructure as Code (IaC) to ensure environment reproducibility.
+**[DataForge](https://ritesh8303.github.io/dataforge/)** is a serverless European job-intelligence platform. Five sources land every day — BA Jobsuche, EURES, Arbeitnow, company ATS feeds, Berlin startups — then get history, quality gates, and APIs.
 
-Integrates Pydantic for rigorous data validation and AWS SNS for real-time monitoring and alerting.
+- **Architecture** — Bronze → Silver (SCD Type 2) → 12 Gold datasets + REST APIs
+- **Quality** — Pydantic at ingest. Completeness, uniqueness, freshness as a published report
+- **Infra** — Lambda · S3 · EventBridge · API Gateway · Terraform · GitHub Actions
+- **Constraint** — still inside the AWS Free Tier
 
-Current Focus
-Expanding my expertise in Cloud Data Engineering and Production Pipeline Architecture.
+[Live dashboard](https://ritesh8303.github.io/dataforge/) · [Source](https://github.com/ritesh8303/dataforge)
 
-Actively exploring opportunities in the data and AI sectors, particularly roles involving complex cloud infrastructure.
+## Also built
 
-I prioritize networking and building "vibe-coded" solutions that prioritize efficiency and code quality.
+| Project | What it is |
+|---|---|
+| [Dubai Real Estate Insights](https://github.com/ritesh8303/Dubai-Real-Estate-Investor-Insights-Dashboard) | Streamlit investor dashboard — KPIs, filters, visual exploration |
+| [DC Bike Rental Forecast](https://github.com/ritesh8303/DC_Bike_Rental_Streamlit.py) | Demand model with weather + calendar features |
+| [Data Science Salaries](https://github.com/ritesh8303/Data-Science-Salaries-streamlit) | Compensation vs experience, location, job family |
+| [3D Portfolio](https://ritesh8303.github.io/portfolio/) | Live telemetry from DataForge + public GitHub events |
 
-📫 Get In Touch
-LinkedIn: https://www.linkedin.com/in/riteshjadhav8303
+## Stack I ship with
+
+**AWS** — Lambda, S3, EventBridge, API Gateway, RDS PostgreSQL, CloudWatch, SNS, SQS DLQ  
+**Data** — Python, Pandas, SQL, DuckDB, Pydantic, Pytest  
+**Ops** — Terraform, GitHub Actions  
+**Analytics** — Power BI, Streamlit
+
+AWS Academy: Cloud Data Pipeline Builder · Data Engineering
+
+## Path
+
+- **M.Sc. Data Science** — University of Europe for Applied Sciences, Potsdam (Mar 2025–)
+- **B.Sc. Data Science** — Symbiosis Skills and Professional University, Pune (2021–2024)
+- **Data Scientist, JP Research India** (2024) — Python pipelines that cut 15+ hours/week of manual QA; Power BI data-health dashboards on crash-research data
+- **AI / CV intern, Marva.AI** (2023) — OpenCV face-recognition in a live product
+
+## Now
+
+Looking for a **company Master's thesis**, a **Werkstudent** role (≤20h/week), or an internship in Germany.
+
+Best fit: data engineering, data quality, cloud data platforms — or AI that reads a warehouse a human can audit.
+
+Berlin / Potsdam · [riteshjadhav359@gmail.com](mailto:riteshjadhav359@gmail.com)
