@@ -8,7 +8,7 @@ I ship live data systems — and the quality layer that keeps AI from hallucinat
 
 [Portfolio](https://ritesh8303.github.io/portfolio/) · [DataForge](https://ritesh8303.github.io/dataforge/) · [LinkedIn](https://linkedin.com/in/riteshjadhav8303) · [Email](mailto:riteshjadhav359@gmail.com)
 
-[![DataForge jobs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2F2aww80hwgj.execute-api.eu-central-1.amazonaws.com%2F&query=%24.total_jobs&label=DataForge%20jobs&color=2563eb)](https://ritesh8303.github.io/dataforge/)
+[![DataForge jobs](https://img.shields.io/badge/DataForge-~15k%20EU%20jobs%2C%20updated%20daily-2563eb)](https://ritesh8303.github.io/dataforge/)
 [![Open](https://img.shields.io/badge/open%20to-junior%20roles%20from%20Mar%202027-22c55e)](mailto:riteshjadhav359@gmail.com)
 
 </div>
@@ -50,8 +50,8 @@ AWS Academy: Cloud Data Pipeline Builder · Data Engineering
 
 - **M.Sc. Data Science** — University of Europe for Applied Sciences, Potsdam (Mar 2025–)
 - **B.Sc. Data Science** — Symbiosis Skills and Professional University, Pune (2021–2024)
-- **Data Scientist, JP Research India** (2024) — Python pipelines that cut 15+ hours/week of manual QA; Power BI data-health dashboards on crash-research data
-- **AI / CV intern, Marva.AI** (2023) — OpenCV face-recognition in a live product
+- **Data Science Intern, JP Research India** (2024) — Python pipelines that cut 15+ hours/week of manual QA; Power BI data-health dashboards on crash-research data
+- **Software Architect, MARVA** (2022) — OpenCV face-recognition web app (Python, Streamlit, MongoDB)
 
 ## Now
 
