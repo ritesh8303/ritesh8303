@@ -9,7 +9,7 @@ I ship live data systems — and the quality layer that keeps AI from hallucinat
 [Portfolio](https://ritesh8303.github.io/portfolio/) · [DataForge](https://ritesh8303.github.io/dataforge/) · [LinkedIn](https://linkedin.com/in/riteshjadhav8303) · [Email](mailto:riteshjadhav359@gmail.com)
 
 [![DataForge jobs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2F2aww80hwgj.execute-api.eu-central-1.amazonaws.com%2F&query=%24.total_jobs&label=DataForge%20jobs&color=2563eb)](https://ritesh8303.github.io/dataforge/)
-[![Open](https://img.shields.io/badge/open-thesis%20%2F%20Werkstudent%20%2F%20internship-22c55e)](mailto:riteshjadhav359@gmail.com)
+[![Open](https://img.shields.io/badge/open%20to-junior%20roles%20from%20Mar%202027-22c55e)](mailto:riteshjadhav359@gmail.com)
 
 </div>
 
@@ -55,7 +55,7 @@ AWS Academy: Cloud Data Pipeline Builder · Data Engineering
 
 ## Now
 
-Looking for a **company Master's thesis**, a **Werkstudent** role (≤20h/week), or an internship in Germany.
+Looking for a **junior Data Engineer, Analytics Engineer or AI Engineer** role from **March 2027**, in Germany or remote. No visa sponsorship needed (post-study permit).
 
 Best fit: data engineering, data quality, cloud data platforms — or AI that reads a warehouse a human can audit.
 
